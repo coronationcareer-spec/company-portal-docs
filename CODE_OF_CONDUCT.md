@@ -1,7 +1,9 @@
 # Code of Conduct
 
 ## Our Commitment
-We aim to maintain a respectful and professional environment for everyone contributing to this project.
+
+We aim to maintain a respectful and professional environment
+for everyone contributing to this project.
 
 ## Expected Behaviour
 
@@ -18,5 +20,6 @@ We aim to maintain a respectful and professional environment for everyone contri
 - Abusive language.
 - Sharing private information without permission.
 
-## Reporting 
+## Reporting
+
 Report inappropriate behaviour to the project maintainer or organisation administrator.
