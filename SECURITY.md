@@ -17,5 +17,5 @@ Do not publish sensitive security information in GitHub issues.
 
 ## Scope
 
-This policy describes the intended security reporting 
+This policy describes the intended security reporting
 process for the fictional Company Portal.
