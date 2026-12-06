@@ -14,4 +14,5 @@
 
 ## Suspicious Activity
 
-Contact IT support if you notice unfamiliar account activity or unexpected login notifications.
+Contact IT support if you notice unfamiliar account
+activity or unexpected login notifications.
