@@ -1,9 +1,11 @@
 # Account Management
 
 ## Profile Management
+
 Employees can review their profile information through the account settings section.
 
 ## Password Changes
+
 Use the account security settings to change your password.
 
 ## Forgotten Password
@@ -14,4 +16,5 @@ Use the account security settings to change your password.
 4. Contact IT support if the reset fails.
 
 ## Account Access
+
 Report unexpected account access problems to the IT support team.

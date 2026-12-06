@@ -1,0 +1,26 @@
+name: Documentation Request
+description: Request a new guide or improvement.
+title: "[Documentation]: "
+labels: ["documentation", "enhancement"]
+body: 
+  - type: input
+    id: topic
+    attributes: 
+      label: Requested topic
+      placeholder: Employee onboarding
+    validations:
+      required: true
+      
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is this needed?
+    validations: 
+      required: true
+
+  - type: textarea 
+    id: requirements
+    attributes: 
+      label: Suggested content
+    validations: 
+      required: true
