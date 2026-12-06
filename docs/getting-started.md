@@ -2,7 +2,8 @@
 
 ## Introduction
 
-The Company Portal provides employees with access to internal company information and resources.
+The Company Portal provides employees with access
+to internal company information and resources.
 
 ## Signing In
 
