@@ -1,6 +1,7 @@
 # Getting Started
 
 ## Introduction
+
 The Company Portal provides employees with access to internal company information and resources.
 
 ## Signing In
@@ -44,4 +45,5 @@ The Company Portal provides employees with access to internal company informatio
 
 ## Need Help?
 
-Contact the IT support team if you experience problems accessing the portal.
+Contact the IT support team if you experience
+problems accessing the portal.
