@@ -2,7 +2,8 @@
 
 ## Reporting Vulnerabilities
 
-Report suspected security vulnerabilities privately to the organisation's designated security team.
+Report suspected security vulnerabilities 
+privately to the organisation's designated security team.
 
 Do not publish sensitive security information in GitHub issues.
 
@@ -15,4 +16,6 @@ Do not publish sensitive security information in GitHub issues.
 - Avoid sharing confidential employee information.
 
 ## Scope
-This policy describes the intended security reporting process for the fictional Company Portal.
+
+This policy describes the intended security reporting 
+process for the fictional Company Portal.
