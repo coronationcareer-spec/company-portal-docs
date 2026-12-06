@@ -43,4 +43,5 @@ The Company Portal provides employees with access to internal company informatio
 6. Create a new password and sign in.
 
 ## Need Help?
+
 Contact the IT support team if you experience problems accessing the portal.
