@@ -1,6 +1,6 @@
 # Security Guidelines
 
-## Protect Your Credentials 
+## Protect Your Credentials
 
 - Never share your password.
 - Use a strong, unique password.
@@ -13,4 +13,5 @@
 - Keep your browser and operating system updated.
 
 ## Suspicious Activity
+
 Contact IT support if you notice unfamiliar account activity or unexpected login notifications.
