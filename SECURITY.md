@@ -2,7 +2,7 @@
 
 ## Reporting Vulnerabilities
 
-Report suspected security vulnerabilities 
+Report suspected security vulnerabilities
 privately to the organisation's designated security team.
 
 Do not publish sensitive security information in GitHub issues.
