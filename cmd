@@ -1,6 +1,6 @@
 
 $Owner = "coronationcareer-spec"
-$Repo = "website-redesign"
+$Repo = "company-portal-docs"
 $ProjectNumber = 2
 $Base = "$HOME\GitHub-Evidence"
 $Evidence = "$Base\$Repo-evidence"
