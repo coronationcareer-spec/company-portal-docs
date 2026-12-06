@@ -1,4 +1,5 @@
 # Contribution Guidelines
+
 Thank you for contributing  to the Company Portal documentation.
 
 ## Before Contributing
@@ -25,6 +26,7 @@ Thank you for contributing  to the Company Portal documentation.
 - Check spelling and formatting.
 
 ## Commit Message
+
 Use descriptive commit messages.
 
 Examples:
