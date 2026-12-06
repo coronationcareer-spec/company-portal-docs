@@ -20,5 +20,5 @@
 
 ## Getting Further Help
 
-Provide the IT support team with a description of the problem 
+Provide the IT support team with a description of the problem
 and any relevant error messages.
